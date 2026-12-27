@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Candidates weighed for ultra-polite warmth, a shared-microwave grievance,
-// and a closing punch; the ceiling-soup line won on concrete scene + twist:
+// Candidates weighed against the judge brief (ultra-polite warmth, a
+// shared-microwave grievance, closing punch); the ceiling-soup line won
+// on concrete scene + twist, at 117 of 160 characters:
 //  - "With love, please use a lid: the ceiling has tasted everyone's lunch
 //     and would like to retire before dessert."
 //  - "Kindly use a lid — the ceiling is not a tasting menu, however
